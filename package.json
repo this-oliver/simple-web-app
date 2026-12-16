@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "express": "^5.2.1",
-    "helmet": "^8.3.0"
+    "helmet": "^9.0.0"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^9.0.0",
